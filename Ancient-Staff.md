@@ -15,7 +15,7 @@ An Ancient Staff is a weapon that can be swing to deal damage, or be used to cra
 ## Obtaining
 
 ### Crafting
-An ancient staff can be crafted using 3 divinite scrap, or 3 netherite ingots.
+An ancient staff can be crafted using 3 [divinite scrap](https://github.com/SirSquidly/A-Squidly-Minecraft-Movie-Mod/wiki/Divinite-Scrap), or 3 netherite ingots.
 
 ## Usage
 ### Attacking
