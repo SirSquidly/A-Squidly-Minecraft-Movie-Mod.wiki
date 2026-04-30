@@ -2,7 +2,7 @@
 
 | Divinite Scrap                                                                                                                                                     |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| <br><img align="center" img src='https://i.imgur.com/PslJAaf.png' width='200'><br><br><img align="center" img src='https://i.imgur.com/LT4EpHE.png' width='75'><br> |
+| <br><img align="center" img src='https://i.imgur.com/PslJAaf.png' width='200'><br><br><img align="center" img src='https://i.imgur.com/19LOQLj.png' width='75'><br> |
 | Renewable &emsp;&emsp;&emsp;&emsp;&emsp;  No                                                                                                                                     |
 | Stackable &emsp;&emsp;&emsp;&emsp;&emsp; &nbsp; Yes (64)                                                                                                                             |
 
