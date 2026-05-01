@@ -21,7 +21,7 @@ An ancient staff can be crafted using 3 [divinite scrap](https://github.com/SirS
 ### Attacking
 Pressing Attack while holding an ancient staff inflicts 5 (![❤️|9](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![❤️](https://minecraft.wiki/images/Heart_%28icon%29.png?faf83)![💔](https://minecraft.wiki/images/Half_Heart_%28icon%29.png?cb16e)) damage on mobs and players. Upon preforming damage, the ancient staff's durability decreases by 1.
 ### Crafting
-An Orb of Dominance and an ancient staff can be used to craft a Staff of Dominance.
+An [orb of dominance](https://github.com/SirSquidly/A-Squidly-Minecraft-Movie-Mod/wiki/Orb-of-Dominance) and an ancient staff can be used to craft a Staff of Dominance.
 
 ## History
 | Version | Changes             |
