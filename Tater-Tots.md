@@ -11,7 +11,7 @@
 | Stackable &emsp;&emsp;&emsp;&emsp; &nbsp;&nbsp;&nbsp; Yes (64)|
 
 
-A tater tot is a food and serves as _ammunition for a potato launcher_⁽¹⁾.
+A tater tot is a food and serves as _ammunition for a [potato launcher](https://github.com/SirSquidly/A-Squidly-Minecraft-Movie-Mod/wiki/Potato-Launcher)_⁽¹⁾.
 ## Obtaining
 
 ### Crafting
@@ -25,7 +25,7 @@ To eat tater tots. Eating one restores 1 (![🍖](https://minecraft.wiki/images/
 A player can consume tater tots about twice as fast as other food items.
 
 ### _Potato Launcher_⁽¹⁾
-A tater tot can be used as ammunition for a potato launcher, offering the least gravity, and the least damage. The ease of obtaining quantities of tater tots though makes it the ideal ammunition for the weapon.
+A tater tot can be used as ammunition for a [potato launcher](https://github.com/SirSquidly/A-Squidly-Minecraft-Movie-Mod/wiki/Potato-Launcher), offering the least gravity, and the least damage. The ease of obtaining quantities of tater tots though makes it the ideal ammunition for the weapon.
 
 ## History
 | Version | Changes          |
